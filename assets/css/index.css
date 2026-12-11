@@ -1,0 +1,18 @@
+@import "./_settings.css";
+@import "./_buttons.css";
+@import "./_header.css";
+@import "./_footer.css";
+@import "./_appel.css";
+
+/* Homepage */
+@import "./_hero.css";
+@import "./_institut.css";
+@import "./_nos-prestations.css";
+@import "./_nos-realisations.css";
+@import "./_contact.css";
+
+/* Error 404 */
+@import "./_error404.css";
+
+/* Legal */
+@import "./_legal.css";
