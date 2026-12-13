@@ -15,6 +15,10 @@
     grid-template-columns: repeat(2, 1fr);
     gap: 50px;
 
+    @media screen and (max-width: 550px) {
+      grid-template-columns: 1fr;
+    }
+
     .item {
       padding: 50px;
       background: var(--white);
